@@ -1,0 +1,6 @@
+@Golden_Club_Backend_HostAddress = http://localhost:5077
+
+GET {{Golden_Club_Backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
